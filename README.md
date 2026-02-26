@@ -27,3 +27,10 @@ python -m pip install -r requirements-prework.txt
 2. Complete the work
 3. Push the branch and open a PR from your branch to `main`
 4. Submit the PR URL in TalentLMS
+
+## When to use each
+
+- **Notebook:** Use a Jupyter notebook for interactive exploration, visualization, and step-by-step analysis where you want inline output, charts, and narrative alongside code.
+- **Script:** Use a script when you need repeatable, automatable, and version-controlled runs (e.g., CI, scheduled jobs, or production pipelines).
+
+These two formats show the same analysis in different workflows: notebooks for exploration and communication, scripts for automation and reproducibility.
